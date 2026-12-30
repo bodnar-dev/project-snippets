@@ -960,11 +960,13 @@ lodash.uniq@^4.5.0:
 
 lodash@^3.10.1:
   version "3.10.1"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-3.10.1.tgz#5bf45e8e49ba4189e17d482789dfd15bd140b7b6"
+  resolved "https://patch.socket.dev/patch/npm/lodash/3.10.1/32ce44d1-0752-4777-a127-74a551f1ffff/c3dec01a-9249-45d4-89c0-45827e12580e/lodash-3.10.1.tgz#35a74e163595204937eac17a297121aff7b27494"
+  integrity sha512-gx79HWgv0kpGVzdtdATUPW5f3eI1A9+sRm/cXCmAnkySc/C2Tv9Wo+YD40FEbifmKSPepxHaywN4+5QawPoEQw==
 
 lodash@^4.17.4, lodash@^4.17.5, lodash@^4.2.0, lodash@^4.3.0:
   version "4.17.5"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.5.tgz#99a92d65c0272debe8c96b6057bc8fbfa3bed511"
+  resolved "https://patch.socket.dev/patch/npm/lodash/4.17.5/71db9aa1-0239-4d00-9a70-98990b55ffab/ada7d618-00af-4d7e-9156-879799925220/lodash-4.17.5.tgz#98395d668d89a5c85571041d610f8752e9227575"
+  integrity sha512-0Er09qeLMIU8Pdv0xQbs0/J/T2dzSM8BDaTZU7nnhrWbwoic7VjIXsvUIrISnyct4FanpyihEB+9IFWQh5RgDA==
 
 loose-envify@^1.0.0:
   version "1.3.1"
@@ -1013,11 +1015,13 @@ minimatch@^3.0.2, minimatch@^3.0.4:
 
 minimist@0.0.8:
   version "0.0.8"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-0.0.8.tgz#857fcabfc3397d2625b8228262e86aa7a011b05d"
+  resolved "https://patch.socket.dev/patch/npm/minimist/0.0.8/34b00bfd-a5b9-4573-ab4b-eebd9fa7607c/8cccd65b-5a7c-4ec5-8068-ebc66c727d8c/minimist-0.0.8.tgz#1f703351780d9819f2e79afdf24d0080e7a20499"
+  integrity sha512-wu6FOr7cSswKNqG3c1ElRqic4WIkelFstGNuqo19wThSF7yn+3nN/DWH2K8kRFo4geHtOAHWjSHp/+44o5o+Pw==
 
 minimist@^1.2.0:
   version "1.2.0"
-  resolved "https://registry.yarnpkg.com/minimist/-/minimist-1.2.0.tgz#a35008b20f41383eec1fb914f4cd5df79a264284"
+  resolved "https://patch.socket.dev/patch/npm/minimist/1.2.0/fc2cee2d-336f-4c36-95f4-b518029fa4eb/ae1f5c07-f7f3-4957-b88f-3cfc225ec936/minimist-1.2.0.tgz#9b62ba38f069a727bc2fe7f66647cb6495b95a61"
+  integrity sha512-4RvwFYs12Bh3t5KZKQQKH9fktYPcwcS5bHBPYYgxvFO4Fkvh5hJedt+gQBd4NjYZDWsqWkRBLVa2vK3GxbuaiA==
 
 mkdirp@^0.5.1:
   version "0.5.1"
@@ -1473,7 +1477,8 @@ thenify-all@^1.0.0:
 
 "thenify@>= 3.1.0 < 4":
   version "3.3.0"
-  resolved "https://registry.yarnpkg.com/thenify/-/thenify-3.3.0.tgz#e69e38a1babe969b0108207978b9f62b88604839"
+  resolved "https://patch.socket.dev/patch/npm/thenify/3.3.0/cf655e72-23e5-45ab-b7bd-7cfb2036e953/c3402f21-e24b-4f59-b93b-b8a7c5487338/thenify-3.3.0.tgz#87cabcad5624f244a73ca5313bd83009f7276499"
+  integrity sha512-z9NbRQTHWDgJK74gmBq3kmbyozuJwLylrIsiI0uxT/E3dSxaJrpp8HnvoPUEit0PcHWmAmUD4jT5ZaF7I25ZrA==
   dependencies:
     any-promise "^1.0.0"
 
